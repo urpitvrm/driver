@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "dsd"
+name = "driver_state_detection"
 version = "0.1.0"
 description = ""
 authors = ["Ettore Candeloro"]
